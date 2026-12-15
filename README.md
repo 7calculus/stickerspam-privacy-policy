@@ -1,1 +1,0 @@
-# stickerspam-privacy-policy
